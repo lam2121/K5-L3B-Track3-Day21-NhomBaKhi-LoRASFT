@@ -3,10 +3,11 @@
 Nhóm: Nguyễn Văn Lâm (2A202604115), Nguyễn Trọng Khiêm (2A202604109) · Máy: [điền: Colab T4 / GPU / Mac / CPU] · Adapter: [điền: live do nhóm train / recorded của GV]
 Đường: [điền: LogiX / tự do: dữ liệu của nhóm, benchmark của nhóm, hay cả hai] · Model: [điền: Qwen3-0.6B hoặc model nhóm chọn]
 Repo: K5-L3B-Track3-Day21-NhomBaKhi-LoRASFT · Thành viên và đóng góp: xem `TEAM.md`
-Link adapter / GGUF: [điền link HF hoặc Drive] · Công cụ AI đã dùng: [điền, hoặc "không"]
+Link adapter / GGUF: [điền link HF hoặc Drive] · Công cụ AI đã dùng: Codex
 
 ## 1 · Mask audit
-[viết 2–3 câu: phần nào được tính loss, phần nào bị loại, vì sao]
+Ở quyết định thứ 3 của `A-0002`, mask `decision` tính loss trên 37/1194 token (3,1%), gồm lệnh gọi `assign_vehicle` và token kết thúc `<|im_end|>`.
+Các `<tool_response>` là dữ liệu đầu vào để chọn xe nên được che khỏi loss, và prompt inference khớp phần đầu của row train.
 
 ## 2 · Train
 Config: [điền r, α, target modules, lr, epochs] · rows: [số] · thời gian: [số] phút.
