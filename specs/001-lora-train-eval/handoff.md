@@ -3,7 +3,7 @@
 > Người 1 điền file này ngay khi xong `steps/2_train.py` và `steps/3_compare.py`, rồi push lên Git để Người 2 tải adapter làm CP4 và điền `submission/REPORT.md`.
 
 ## 1. Link Adapter (Gitignored)
-- **Adapter Link (Drive / HF):** `[Lâm upload n21-lora.zip lên Drive/HF rồi dán link mở được vào đây]`
+- **Adapter Link (Drive / HF):** https://drive.google.com/drive/folders/1Iaj3qAsj1fI-1K_BNnYPfOB75DyXBx5A?usp=sharing (`n21-lora.zip`)
 - **Nhãn Adapter (`live` / `recorded`):** `live` (adapter do nhóm tự train)
 - **Máy chạy train & eval:** `Google Colab Tesla T4 GPU` (`fp16` khi train, `fp32` khi eval)
 
