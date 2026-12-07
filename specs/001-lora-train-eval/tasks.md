@@ -22,6 +22,6 @@
 - [x] T110 Commit và push `results/base-*.json`, `results/adapted-*.json`, `results/compare.json`, `results/summary.md`, `specs/001-lora-train-eval/handoff.md` lên `main` (hoặc báo Người 2 pull + tải `adapters/n21-lora` từ link Drive/HF). **Không commit `adapters/`!**
 
 ## Phase 5: Bonus (Tùy chọn, song song lúc Người 2 chạy CP4) & Chốt nộp bài
-- [ ] T111 *(Bonus +5đ)* Backup `results/*.json` ra tạm, chạy `python steps/2_train.py --contracts tool sql --out adapters/n21-both` và chạy đánh giá, sau đó lưu toàn bộ kết quả bonus vào `results/bonus/both-contracts/` và khôi phục nguyên trạng `results/*.json` chuẩn *(hoặc dùng `--target q_proj,v_proj` cho +3đ)*.
+- [x] T111 *(Bonus +5đ)* Backup `results/*.json` ra tạm, chạy `python steps/2_train.py --contracts tool sql --out adapters/n21-both` và chạy đánh giá, lưu toàn bộ kết quả bonus vào `results/bonus/` (`both-compare.json`, `both-summary.md`, `both-train_meta.json`, `both-adapted-*.json`) và giữ nguyên `results/*.json` chuẩn.
 - [ ] T112 Thu thập thông tin (Họ tên, MSSV, tóm tắt 2–3 câu, % đóng góp, xác nhận LMS) từ Người 2, điền hoàn chỉnh `TEAM.md` (xóa dòng `[điền]` và dòng STT 3 nếu chỉ có 2 người), commit & push lên `main`.
 - [ ] T113 Tự nộp link repo lên LMS trước 23h59 GMT+7.
