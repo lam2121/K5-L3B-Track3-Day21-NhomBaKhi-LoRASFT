@@ -4,8 +4,8 @@
 **Owner**: Nguyễn Văn Lâm (`2A202604115` — Nhóm trưởng)
 
 ## Phase 1: Setup & Branch Isolation (t=0) [P]
-- [ ] T101 [P] Kiểm tra quyền repo GitHub `K5-L3B-Track3-Day21-NhomBaKhi-LoRASFT` (đảm bảo Người 2 có quyền push và GV/TA truy cập được nếu private).
-- [ ] T102 [P] Tạo nhánh riêng: `git checkout -b feat/001-lora-train-eval`
+- [x] T101 [P] Kiểm tra quyền repo GitHub `K5-L3B-Track3-Day21-NhomBaKhi-LoRASFT` (đảm bảo Người 2 có quyền push và GV/TA truy cập được nếu private).
+- [x] T102 [P] Tạo nhánh riêng: `git checkout -b feat/001-lora-train-eval`
 - [ ] T103 [P] Mở Google Colab (Runtime → **T4 GPU**), clone repo, cài `pip install -r requirements.txt` và xác nhận `python -m pytest -q tests` pass.
 
 ## Phase 2: CP2 — Data + LoRA SFT Training (45′) [P]
