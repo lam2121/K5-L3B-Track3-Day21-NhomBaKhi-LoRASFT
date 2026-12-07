@@ -4,7 +4,7 @@ Tên nhóm: NhomBaKhi · Lớp: L3B · Repo: K5-L3B-Track3-Day21-NhomBaKhi-LoRAS
 
 | STT | Họ và tên | MSSV | Vai trò | Đã nộp link LMS |
 |---|---|---|---|---|
-| 1 | Nguyễn Văn Lâm (trưởng nhóm) | 2A202604115 | Trưởng nhóm · CP2 (Train LoRA), CP3 (So sánh & Regression), chốt TEAM.md | chưa |
+| 1 | Nguyễn Văn Lâm (trưởng nhóm) | 2A202604115 | Trưởng nhóm · CP2 (Train LoRA), CP3 (So sánh & Regression), chốt TEAM.md | có |
 | 2 | Nguyễn Trọng Khiêm | 2A202604109 | CP1 (Mask Audit), CP4 (Export GGUF), tổng hợp REPORT & Verify | chưa |
 
 # Cá nhân
