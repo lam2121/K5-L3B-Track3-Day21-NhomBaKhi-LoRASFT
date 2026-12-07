@@ -24,7 +24,10 @@
 - **Regression (`sql`, `few`):** `0.17` (`0.1667`) → `0.18` (`0.1833`) (`delta: +0.0166`, không bị suy giảm trên contract không train; `format` tăng `0.68 → 0.79`)
 - **Failures ghi nhận ở `adapted-tool-zero`:** `[]` (0 lỗi trên 180 lượt; trong khi `base-tool-few` lỗi nhiều nhất ở việc chưa đổi trạng thái xe `23`, chưa huỷ lô `11`, huỷ/từ chối hoặc trả lời mà không gọi `get_shipment` `9+6`, thiếu ticket `9`, thiếu tin nhắn `7`).
 
-## 4. Bonus Training (nếu có) — cho `REPORT.md`
-- **Thí nghiệm:** `[chưa chạy / cập nhật nếu Lâm chạy thêm Ô Bonus]`
-- **File kết quả:** `results/bonus/[nếu có]`
-- **Số liệu tóm tắt:** `[điền nếu có]`
+## 4. Bonus Training (`--contracts tool sql`, +5đ) — cho `REPORT.md`
+- **Thí nghiệm:** Train cả 2 contract `--contracts tool sql --out adapters/n21-both` (`1407` rows: `1040` tool + `367` sql, `46,029 / 1,224,073` tokens = `3.76%` supervised, `176` steps, `14.3` phút / `859.3s`, loss `0.8047 → 0.0006`; link adapter: cùng folder Drive `n21-both.zip`).
+- **File kết quả:** `results/bonus/both-compare.json`, `results/bonus/both-summary.md`, `results/bonus/both-train_meta.json`, `results/bonus/both-adapted-tool-zero.json`, `results/bonus/both-adapted-sql-few.json`
+- **Số liệu đối chiếu (`k=3`, `60` dev tasks/contract, `live`):**
+  - `tool (zero)`: `pass^k = 0.98` (`0.9833`, `pass^1 = 0.99`, `tokens/solved = 3434`) — so với chỉ train `tool` (`1.00`) giảm nhẹ `0.0167` (2/180 lượt thiếu `create_ticket`).
+  - `sql (few)`: `pass^k = 0.85` (`0.8500`, `pass^1 = 0.88`, `format = 1.00`, `tokens/solved = 574`) — tăng mạnh từ `0.17` (base) / `0.18` (chỉ train `tool`) lên `0.85` (`+0.6833` so với base).
+- **Giải thích câu hỏi Bonus ("lúc đó đo regression bằng gì?"):** Khi đã train cả `tool` lẫn `sql`, trong LogiX không còn contract nào chưa train nữa (trường `regression` trong `both-compare.json` thực chất đang chấm lại `sql` đã học, nên không còn là regression check). Muốn đo regression lúc này phải dùng **một benchmark ngoài tập train thứ 3** (ví dụ tác vụ hỏi-đáp tiếng Việt, benchmark suy luận/tổng quát hoặc benchmark tự do khác không nằm trong `tool`/`sql`).
