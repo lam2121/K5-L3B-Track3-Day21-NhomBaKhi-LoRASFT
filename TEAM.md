@@ -13,12 +13,12 @@ Mỗi thành viên có một mục, đặt tên theo mẫu `## HoVaTen-MSSV` (kh
 
 ## NguyenVanLam-2A202604115
 
-- Checkpoint đã làm: CP2, CP3
-- Đã làm gì: [viết 2–3 câu tóm tắt sau khi chạy xong CP2, CP3 và phần bonus nếu có]
+- Checkpoint đã làm: CP2, CP3, Bonus (`--contracts tool sql`)
+- Đã làm gì: Thiết lập cấu trúc GitHub Spec Kit cho nhóm, cấu hình notebook Colab T4, chạy huấn luyện LoRA (`adapters/n21-lora`, 1040 rows, 11.4 phút) và so sánh base (`zero`/`few`) vs adapted (`zero`) + regression SQL trên đủ 60 dev task (`k=3`). Thực hiện thêm thí nghiệm Bonus train cả hai contract (`tool` + `sql`, 1407 rows) và đẩy adapter lên Google Drive.
 - Đóng góp: 50%
 
 ## NguyenTrongKhiem-2A202604109
 
 - Checkpoint đã làm: CP1, CP4
-- Đã làm gì: [viết 2–3 câu tóm tắt sau khi chạy xong CP1, CP4, tổng hợp REPORT và verify]
+- Đã làm gì: Thực hiện Mask Audit (`steps/1_mask_audit.py`) và viết phân tích cơ chế masking trong `submission/mask_audit.md`. Chạy export GGUF (`f16`, `Q8_0`, `Q4_K_M`), kiểm thử round-trip với `llama-server b12977` trên lát cắt 30 task dev, upload các bản GGUF lên Drive và tổng hợp `submission/REPORT.md`.
 - Đóng góp: 50%
