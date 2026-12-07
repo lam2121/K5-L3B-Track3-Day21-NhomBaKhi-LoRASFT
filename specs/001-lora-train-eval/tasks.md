@@ -23,5 +23,5 @@
 
 ## Phase 5: Bonus (Tùy chọn, song song lúc Người 2 chạy CP4) & Chốt nộp bài
 - [x] T111 *(Bonus +5đ)* Backup `results/*.json` ra tạm, chạy `python steps/2_train.py --contracts tool sql --out adapters/n21-both` và chạy đánh giá, lưu toàn bộ kết quả bonus vào `results/bonus/` (`both-compare.json`, `both-summary.md`, `both-train_meta.json`, `both-adapted-*.json`) và giữ nguyên `results/*.json` chuẩn.
-- [ ] T112 Thu thập thông tin (Họ tên, MSSV, tóm tắt 2–3 câu, % đóng góp, xác nhận LMS) từ Người 2, điền hoàn chỉnh `TEAM.md` (xóa dòng `[điền]` và dòng STT 3 nếu chỉ có 2 người), commit & push lên `main`.
+- [x] T112 Thu thập thông tin (Họ tên, MSSV, tóm tắt 2–3 câu, % đóng góp, xác nhận LMS) từ Người 2, điền hoàn chỉnh `TEAM.md` (xóa dòng `[điền]` và dòng STT 3 nếu chỉ có 2 người), commit & push lên `main`.
 - [x] T113 Tự nộp link repo lên LMS trước 23h59 GMT+7.
